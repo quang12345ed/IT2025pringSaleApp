@@ -1,0 +1,12 @@
+D:\IT2025pringSaleApp\HibernateDemo\src\main\java\com\dht\hibernatedemo\HibernateDemo.java
+D:\IT2025pringSaleApp\HibernateDemo\src\main\java\com\dht\hibernatedemo\HibernateUtils.java
+D:\IT2025pringSaleApp\HibernateDemo\src\main\java\com\dht\pojo\Category.java
+D:\IT2025pringSaleApp\HibernateDemo\src\main\java\com\dht\pojo\Comment.java
+D:\IT2025pringSaleApp\HibernateDemo\src\main\java\com\dht\pojo\OrderDetail.java
+D:\IT2025pringSaleApp\HibernateDemo\src\main\java\com\dht\pojo\ProdTag.java
+D:\IT2025pringSaleApp\HibernateDemo\src\main\java\com\dht\pojo\Product.java
+D:\IT2025pringSaleApp\HibernateDemo\src\main\java\com\dht\pojo\SaleOrder.java
+D:\IT2025pringSaleApp\HibernateDemo\src\main\java\com\dht\pojo\Tag.java
+D:\IT2025pringSaleApp\HibernateDemo\src\main\java\com\dht\pojo\User.java
+D:\IT2025pringSaleApp\HibernateDemo\src\main\java\com\dht\repositories\impl\CategoryRepositoryImpl.java
+D:\IT2025pringSaleApp\HibernateDemo\src\main\java\com\dht\repositories\impl\ProductRepositoryImpl.java
